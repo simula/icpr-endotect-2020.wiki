@@ -1,7 +1,6 @@
 For the Polyp Segmentation Task, the most commonly used metrics are the Dice coefficient (DSC) or overlap index and mean Intersection over Union (mIoU), also known as the Jaccard index. The dice coefficient is a metric for comparison of the similarities between two given samples. Dice coefficient is defined as :
 
-
-Dice = https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A1%7D%7D%20%5Ctext%7BDice%7D%28A%2CB%29%20%3D%20%5Cfrac%7B2%5Ctimes%7CA%20%5Ccap%20B%7C%7D%7B%7CA%7C%20&plus;%20%7CB%7C%7D%20%3D%5Cfrac%7B2%20%5Ctimes%20TP%7D%20%7B2%20%5Ctimes%20TP%20&plus;%20FP%20&plus;%20FN%7D%20%5Cend%7Bequation%7D
+![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A1%7D%7D%20%5Ctext%7BDice%7D%28A%2CB%29%20%3D%20%5Cfrac%7B2%5Ctimes%7CA%20%5Ccap%20B%7C%7D%7B%7CA%7C%20&plus;%20%7CB%7C%7D%20%3D%5Cfrac%7B2%20%5Ctimes%20TP%7D%20%7B2%20%5Ctimes%20TP%20&plus;%20FP%20&plus;%20FN%7D%20%5Cend%7Bequation%7D)
 
 The intersection over union (IoU) or Jaccard index is defined as the ratio of intersection of two metrics over a union of two corresponding metrics. The IoU is defined as:
 
