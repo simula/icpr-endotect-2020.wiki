@@ -14,6 +14,8 @@ For the classification task, we provide standard metrics such as sensitivity, sp
 
 ![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A5%7D%7D%20%5Ctext%20%7B%24F_1%24-score%7D%7E%28F1%29%20%3D%202%5Ctimes%20%7B%5Cfrac%7B%28p%5Ctimes%20r%29%7D%20%7Bp%20&plus;%20r%7D%7D%20%5Cend%7Bequation%7D)
 
+
+For the efficiency task the official evaluation metrics is Frame per second (FPS). 
 ![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A7%7D%7D%20%5Ctext%20%7BFrame%20Per%20Second%7D%7E%28FPS%29%20%3D%20%7B%5Cfrac%7B1%7D%20%7Bsec%20/frame%7D%7D%20%5Cend%7Bequation%7D)
 
 
