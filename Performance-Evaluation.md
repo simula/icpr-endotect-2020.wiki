@@ -38,3 +38,7 @@ In the above equation, A signifies the predicted set of pixels, and B is the gro
 We encourage calculating both the parameters. The competition will be evaluated and the teams ranked on the basis of  IoU. 
 
 For the Algorithm Efficiency Task, we require participants to submit their detection algorithm as part of a Docker image so that we can evaluate it on our hardware. Submissions for this task will be evaluated based on the algorithms speed and segmentation performance. Speed will be measured by frames-per-second, while segmentation performance will be measured using the same metrics as described in Task 1.
+
+### Automatic Report Task
+
+For the automatic reporting task, we ask the participants to provide the generated text report from the videos provided by the organizers
