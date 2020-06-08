@@ -1,3 +1,33 @@
+\begin{equation}{\label{eq:1}}
+\text{Recall}~(REC) = \frac{TP} {TP + FN}
+\end{equation}
+%
+\begin{equation}{\label{eq:2}}
+\text{Specificity}~(SPEC) = \frac{TN} {TN + FP}
+\end{equation}
+%
+\begin{equation}{\label{eq:3}}
+\text{Precision}~(PREC) =\frac{TP} {TP + FP}
+\end{equation}
+%
+\begin{equation}{\label{eq:4}}
+\text{Accuracy}~(ACC) ={\frac{TP + TN} {TP + TN + FP + FN}} 
+\end{equation}
+%
+\begin{equation}{\label{eq:6}}
+\text{MCC} ={\frac{(TP\times TN) -(FN \times FP)}{\sqrt{n}}}, 
+\end{equation}
+where ${n = {(TP + FN)(TN +FP)(TP + FP)(TN + FN)}}$
+%
+\begin{equation}{\label{eq:5}}
+\text {$F_1$-score}~(F1)  = 2\times {\frac{(p\times r)} {p + r}}
+\end{equation}
+%
+\begin{equation}{\label{eq:7}}
+\text {Frame Per Second}~(FPS) = {\frac{1} {sec /frame}}
+\end{equation}
+
+
 For the Polyp Segmentation Task, the most commonly used metrics are the Dice coefficient (DSC) or overlap index and mean Intersection over Union (mIoU), also known as the Jaccard index. The dice coefficient is a metric for comparison of the similarities between two given samples. Dice coefficient is defined as :
 
 DSC (A, B) =2 |A  B||A| + |B|= 2TP2TP + FP + FN  (1)
