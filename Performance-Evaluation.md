@@ -1,4 +1,4 @@
-Multi-Class Disease Classification Task
+### Multi-Class Disease Classification Task
 
 For the classification task, we provide standard metrics such as sensitivity, specificity, precision, accuracy, F1-score. However, the official evaluation metrics for the task is MCC. 
 
@@ -16,7 +16,7 @@ For the classification task, we provide standard metrics such as sensitivity, sp
 
 ![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A6%7D%7D%20%5Ctext%7BMCC%7D%20%3D%7B%5Cfrac%7B%28TP%5Ctimes%20TN%29%20-%28FN%20%5Ctimes%20FP%29%7D%7B%5Csqrt%7B%28TP%20&plus;%20FN%29%28TN%20&plus;FP%29%28TP%20&plus;%20FP%29%28TN%20&plus;%20FN%29%7D%7D%7D%2C%20%5Cend%7Bequation%7D)
 
-Efficiency Task
+### Efficiency Task
 
 For the efficiency task the official evaluation metrics is Frame per second (FPS). 
 ![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A7%7D%7D%20%5Ctext%20%7BFrame%20Per%20Second%7D%7E%28FPS%29%20%3D%20%7B%5Cfrac%7B1%7D%20%7Bsec%20/frame%7D%7D%20%5Cend%7Bequation%7D)
