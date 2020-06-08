@@ -11,6 +11,7 @@ For the classification task, we provide standard metrics such as sensitivity, sp
 ![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A4%7D%7D%20%5Ctext%7BAccuracy%7D%7E%28ACC%29%20%3D%7B%5Cfrac%7BTP%20&plus;%20TN%7D%20%7BTP%20&plus;%20TN%20&plus;%20FP%20&plus;%20FN%7D%7D%20%5Cend%7Bequation%7D)
 
 ![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A5%7D%7D%20%5Ctext%20%7B%24F_1%24-score%7D%7E%28F1%29%20%3D%202%5Ctimes%20%7B%5Cfrac%7B%28p%5Ctimes%20r%29%7D%20%7Bp%20&plus;%20r%7D%7D%20%5Cend%7Bequation%7D)
+
 ![](![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%7B%5Clabel%7Beq%3A6%7D%7D%20%5Ctext%7BMCC%7D%20%3D%7B%5Cfrac%7B%28TP%5Ctimes%20TN%29%20-%28FN%20%5Ctimes%20FP%29%7D%7B%5Csqrt%7B%7B%28TP%20&plus;%20FN%29%28TN%20&plus;FP%29%28TP%20&plus;%20FP%29%28TN%20&plus;%20FN%29%7D%7D%7D%7D%2C%20%5Cend%7Bequation%7D))
 
 
