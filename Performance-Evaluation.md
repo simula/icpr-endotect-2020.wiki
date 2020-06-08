@@ -4,7 +4,7 @@ For the Polyp Segmentation Task, the most commonly used metrics are the Dice coe
 
 The intersection over union (IoU) or Jaccard index is defined as the ratio of intersection of two metrics over a union of two corresponding metrics. The IoU is defined as:
 
-IoU (A, B) = A  BA  B=TPTP + FP + FN        (2)
+![](https://latex.codecogs.com/gif.latex?%5Cbegin%7Bequation%7D%20%5Ctext%7BIoU%28A%2CB%29%7D%20%3D%5Cfrac%7BA%20%5Ccap%20B%7D%20%7BA%20%5Ccup%20B%7D%20%3D%20%5Cfrac%7BTP%7D%20%7BTP%20&plus;%20FP%20&plus;%20FN%7D%20%5Cend%7Bequation%7D)
 
 In the above equation, A signifies the predicted set of pixels, and B is the ground truth of the object to be found in the images. TP represents the True Positive, TN represents the True Negative, FP represents the False Positive, and FN represents the False Negative. We encourage calculating both the parameters. The competition will be evaluated and the teams ranked on the basis of  IoU. 
 
