@@ -6,7 +6,7 @@ The subtasks are the following:
 
 * Efficient detection - id: `speed`. The classification should be achieved as fast as possible in terms of data processing speed with the use of visual information and any computation speed-up techniques. The goal is to find a balance between the algorithm's performance in terms of detection accuracy and the performance in terms of data processing speed while keeping in mind that the problem area requires real-time processing and has lack of data. Submissions to this task should be in the form of a Docker image, which will be run on the organizer's machine.
 
-* Segmentation - id: `segmentation`. In the segmentation task, we ask participants to use segmented images provided in the dataset to generate segmentations of polyps automatically. For this task, the participants are asked to submit a zip file containing the predicted mask. The name of the mask image file should be the same as the RGB image file. 
+* Segmentation - id: `segmentation`. In the segmentation task, we ask participants to use test images provided in the dataset to generate segmentations of polyps automatically. For this task, the participants are asked to submit a zip file containing the predicted mask. The name of the mask image file should be the same as the input image file. 
 
 # Submission format
 
