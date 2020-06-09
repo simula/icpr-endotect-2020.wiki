@@ -69,5 +69,5 @@ A Docker image in the format described in [this](https://github.com/Stevenah/bio
 #### Example for the report generation (experimental) subtask:
 One report per video.
 
-### Segmentation subtask
-TBA
+### Segmentation subtask (zip file)
+A single zip file for all the predicted mask. The name of the mask image file should be the same as the input image file. 
