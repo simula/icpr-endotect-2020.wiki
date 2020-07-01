@@ -21,7 +21,7 @@ Competition is open and dataset is available for download.01-07-2020•Competiti
 
 | | | 
 | :---  | :---  |
-| July 1, 2020 | Test dataset available for download | 
+| July 14, 2020 | Test dataset available for download | 
 | November 1, 2020 | Deadline for result submission | 
 | November 7, 2020 | Evaluation results released |  
 | January 10, 2021 | First day of ICPR | 
