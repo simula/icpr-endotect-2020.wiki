@@ -19,7 +19,7 @@ Contact your task organizers if you have any questions.
 
 | | | 
 | :---  | :---  |
-| July 14, 2020 | Test dataset available for download | 
+| July 21 2020 | Test dataset available for download | 
 | November 1, 2020 | Deadline for result submission | 
 | November 7, 2020 | Evaluation results released |  
 | January 10, 2021 | First day of ICPR | 
