@@ -16,8 +16,6 @@ Make sure that your paper describes exactly the conditions for which you submitt
 Contact your task organizers if you have any questions.
 
 # Task schedule
-Competition is open and dataset is available for download.01-07-2020•Competition ends and all participants have submitted their submissions.01-08-2020•Results are returned to the participants.13-19-2020•The first day of ICPR
-
 
 | | | 
 | :---  | :---  |
