@@ -21,4 +21,6 @@ The following files are provided in the *Development* dataset:
 
 * [Development dataset](https://datasets.simula.no/hyper-kvasir/) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
 
-# Test Dataset (TBA)
+# Test Dataset (September 1st)
+
+* [Test dataset](https://drive.google.com/file/d/1DrG3VDTjspgwLq0XS5-DiBvI_94W5chS/view?usp=sharing) archive contains raw images stored in a single directory.
