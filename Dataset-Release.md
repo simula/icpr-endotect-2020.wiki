@@ -25,4 +25,4 @@ The following files are provided in the *Development* dataset:
 
 * [Classification Test Dataset](https://drive.google.com/file/d/1DrG3VDTjspgwLq0XS5-DiBvI_94W5chS/view?usp=sharing) archive contains raw images stored in a single directory.
 
-* [Segmentation Test Dataset](#) Coming soon.
+* [Segmentation Test Dataset](https://drive.google.com/file/d/1eY91KkeFftj2YU2OjXSWawjSgFxZ2BV7/view?usp=sharing) archive contains raw images of polyps stored in a single directory.
