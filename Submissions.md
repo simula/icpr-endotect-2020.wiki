@@ -33,8 +33,11 @@ Submissions to the detection task should be a .CSV file containing the the image
 
 #### Example Entry
 ``imagename,[classification decision],[confidence value / interestingness level / rank, floating point value]``
+
 ``0014d89e-5afa-4186-99f9-4400c8c58a18.jpg,polyp,0.831``
+
 ``ae68bef5-8ca4-42fd-a275-d34ee4ea8c14_00000074.jpg,dyed-resection-margins,0.1234``
+
 ``... ``
 
 #### Ranking
@@ -45,8 +48,11 @@ Submissions to the efficient detection task are similar to the detection task, b
 
 #### Example Entry
 ``imagename,[classification decision],[confidence value, floating point value],[image processing time in seconds, floating point value]``
+
 ``0014d89e-5afa-4186-99f9-4400c8c58a18.jpg,polyp,0.831,2.09``
+
 ``ae68bef5-8ca4-42fd-a275-d34ee4ea8c14_00000074.jpg,dyed-resection-margins,0.1234,0.529``
+
 ``... ``
 
 #### Ranking
