@@ -13,7 +13,7 @@ The subtasks are the following:
 
 Submissions should be submitted in separated files with the following names, depending on the subtask:
 
-     endotect20_GroupName_SubmissionName_SubmissionId_TrainingSamplesUsed.txt
+     endotect20_GroupName_SubmissionName_SubmissionId.txt
 
 **GroupName:** the name of the participating group, maximum 12 symbols (example: `colonwizards`)
 
@@ -21,10 +21,8 @@ Submissions should be submitted in separated files with the following names, dep
 
 **SubmissionId:** the id of the submission, maximum 15 symbols (example: `ver1`)
 
-**TrainingSamplesUsed:** the number of samples in all the classes used to train the classification algorithm. This value will be used to rank the reported performance of runs in case of equally good results showed by different teams. The lower value is better.
 
-
-**Examples:** endotect20_colonwizards_detection_ver1_2000.txt
+**Examples:** endotect20_colonwizards_detection_ver1.txt
 
 For all submissions regarding the detection, the files should report the multi-class classification of each image together with a confidence value/interestingness level/rank and (for the efficient detection subtask only) image processing time, according to the following format:
 
