@@ -11,6 +11,8 @@ The subtasks are the following:
 
 # Submission format
 
+An example of a submission can be found in [this](https://github.com/simula/endotect-2020-sample-submission) repository.
+
 Submissions should be submitted in separated files with the following names, depending on the subtask:
 
      endotect20_GroupName_SubmissionName_SubmissionId.txt
@@ -59,6 +61,3 @@ In all the Efficient detection submissions the ``image processing time in second
 
 ### Segmentation subtask (zip file)
 Submissions to the segmentation task should be a single zip file for all the predicted mask. The name of the predicted mask image should be the same as the input image.
-
-#### Example for the efficient detection (the same hardware for all the participants) task:
-A Docker image in the format described in [this](https://github.com/simula/endotect-2020-sample-submission) repository.
