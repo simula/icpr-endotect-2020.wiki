@@ -1,6 +1,8 @@
 # Submission details
 To submit please zip the submission files and send the zip archive via regular e-mail to the task organizers Pål Halvorsen (paalh at simula.no), Steven Hicks (steven at simula.no), and Michael Riegler (Michael at simula.no). 
 
+An example of a submission can be found in [this](https://github.com/simula/endotect-2020-sample-submission) repository.
+
 The subtasks are the following:
 
 * **Detection subtask** - id: `detection`. The detection task stems from the requirement of the high detection accuracy needed to be viable for use in a clinical setting. Participants are asked to develop algorithms that achieve high classification scores on the 23 different classes presneted in the development dataset. Each submission should consist of a single ".csv" file, which contains one line per image in the unlabeled dataset. Each line should start with the name of the predicted file, followed by the predicted label, and then end with the model's confidence of that prediction.
@@ -10,8 +12,6 @@ The subtasks are the following:
 * **Segmentation** - id: `segmentation`. In the segmentation task, we ask participants to use test images provided in the dataset to generate segmentations of polyps automatically. For this task, the participants are asked to submit a zip file containing the predicted mask. The name of the mask image should be the same as the input image. 
 
 # Submission format
-
-An example of a submission can be found in [this](https://github.com/simula/endotect-2020-sample-submission) repository.
 
 Submissions should be submitted in separated files with the following names, depending on the subtask:
 
