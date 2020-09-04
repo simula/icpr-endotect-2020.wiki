@@ -3,7 +3,7 @@ To submit please zip the submission files and send the zip archive via regular e
 
 An example of a submission can be found in [this](https://github.com/simula/endotect-2020-sample-submission) repository.
 
-The subtasks are the following:
+The tasks are the following:
 
 * **Detection subtask** - id: `detection`. The detection task stems from the requirement of the high detection accuracy needed to be viable for use in a clinical setting. Participants are asked to develop algorithms that achieve high classification scores on the 23 different classes presneted in the development dataset. Each submission should consist of a single ".csv" file, which contains one line per image in the unlabeled dataset. Each line should start with the name of the predicted file, followed by the predicted label, and then end with the model's confidence of that prediction.
 
