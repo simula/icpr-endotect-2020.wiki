@@ -2,5 +2,5 @@
   * [Dataset Details](Dataset-Details)
   * [Dataset Release](Dataset-Release)
 * [Tasks](Tasks)
-    * [Submission details](Tasks#submission-details)
+    * [Task details](Tasks#task-details)
     * [Submission format](Tasks#submission-format)
