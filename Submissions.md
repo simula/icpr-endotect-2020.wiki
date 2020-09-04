@@ -59,7 +59,7 @@ Submissions to the efficient detection task are similar to the detection task, b
 In all the Efficient detection submissions the ``image processing time in seconds`` value refers to a time interval from the moment when image has been completely loaded into memory to the moment of the final decision about the image class made by the classification algorithm. In other words, the full amount of time required to classify a particular image minus time spent to image loading and classification results saving. This image processing time referrers to the classification of the images from the test dataset only, you do not need to include algorithm training time.
 
 ### Segmentation subtask (zip file)
-A single zip file for all the predicted mask. The name of the predicted mask image should be the same as the input image. 
+Submissions to the segmentation task should be a single zip file for all the predicted mask. The name of the predicted mask image should be the same as the input image.
 
 #### Example for the efficient detection (the same hardware for all the participants) task:
 A Docker image in the format described in [this](https://github.com/simula/endotect-2020-sample-submission) repository.
