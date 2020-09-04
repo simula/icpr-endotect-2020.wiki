@@ -2,8 +2,6 @@
 
 ***(recent messages from the task organizers will appear here)***
 
-***March 12th: Wiki for the 2020 ICPR EndoTect Challenge.***
-
 **Participation in this task involves the following steps:**
 
 1. Design your system on the development data (devset): download the development data and design your approach for the task;
