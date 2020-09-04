@@ -1,4 +1,4 @@
-# Submission details
+# Task details
 To submit please zip the submission files and send the zip archive via regular e-mail to the task organizers Pål Halvorsen (paalh at simula.no), Steven Hicks (steven at simula.no), and Michael Riegler (Michael at simula.no). 
 
 An example of a submission can be found in [this](https://github.com/simula/endotect-2020-sample-submission) repository.
